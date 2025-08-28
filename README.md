@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi there! This is Kabirat 👋
+I'm a Backend Developer|Tech Enthusiast. 
 
-<!--
-**abolade20/abolade20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
+A little about me:
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 I’m currently learning and speaking **Python** 
+- 🤔 I’m looking for **opportunities and internships**
+- 📫 Reach me at: **akinyemi08140047545@gmail.com**
+- 😄 Pronouns: **She/Her**
+- ⚡ Fun fact: I hold a **B.Sc in Computer Science**
+  
+---
