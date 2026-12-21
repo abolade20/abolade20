@@ -1,5 +1,5 @@
 # Hi there! This is Kabirat 👋
-I'm a Backend Developer|Tech Enthusiast. 
+I'm a Software Developer|Tech Enthusiast. 
 
 ---
 A little about me:
